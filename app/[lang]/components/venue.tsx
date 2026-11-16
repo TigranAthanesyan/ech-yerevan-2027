@@ -44,9 +44,6 @@ export async function Venue() {
               <p className="mt-3 text-sm tracking-widest uppercase text-white/80 lg:text-base">
                 {venue.address}
               </p>
-              <p className="mt-1 text-sm tracking-widest uppercase text-white/80 lg:text-base">
-                {venue.airport}
-              </p>
             </Reveal>
             <Reveal delay={300}>
               <a

@@ -113,7 +113,6 @@ const hy: Dictionary = {
     mapLink: "Բացել Google Maps-ում",
     mapUrl:
       "https://www.google.com/maps/search/?api=1&query=Karen+Demirchyan+Sports+and+Concerts+Complex+Yerevan",
-    airport: "Միջազգային օդանավակայան՝ «Զվարթնոց» (EVN)",
     timelineTitle: "Պատմություն",
     timeline: [
       { year: "1983", text: "Համալիրը բացվում է հոկտեմբերի 31-ին։" },
@@ -159,7 +158,7 @@ const hy: Dictionary = {
   partners: {
     organisers: {
       "european-gymnastics": {
-        name: "Եվրոպական մարմնամարզություն (European Gymnastics)",
+        name: "Եվրոպական մարմնամարզություն",
         role: "Կազմակերպիչ",
       },
       "armenian-gymnastics-federation": {
@@ -184,7 +183,7 @@ const hy: Dictionary = {
   footer: {
     title: "Կապ",
     eventLabel: "Հարցեր միջոցառման վերաբերյալ",
-    followUs: "Հետևեք մեզ",
+    followUs: "Հետեվեք մեզ",
     addresses: {
       "european-gymnastics": ["Avenue de la Gare 12", "1003 Lausanne"],
       "armenian-gymnastics-federation": ["Մոսկովյան փող., 3 շենք", "Երևան 0001, Հայաստան"],

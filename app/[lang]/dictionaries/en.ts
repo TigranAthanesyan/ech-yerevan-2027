@@ -110,7 +110,6 @@ const en = {
     mapLink: "Open in Google Maps",
     mapUrl:
       "https://www.google.com/maps/search/?api=1&query=Karen+Demirchyan+Sports+and+Concerts+Complex+Yerevan",
-    airport: "International airport: Zvartnots (EVN)",
     timelineTitle: "History",
     timeline: [
       { year: "1983", text: "The complex opens on 31 October." },
