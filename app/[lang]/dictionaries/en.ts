@@ -138,13 +138,13 @@ const en = {
     title: "Tickets",
     tag: "Coming soon",
     status: "Ticket information coming soon",
-    note: "Tickets are not on sale yet. Details on prices and where to buy will be published here and on the official channels.",
+    note: "Tickets are not on sale yet. They will be sold through Ticketon (ticketon.am). Prices and the sales date will be published here and on the official channels.",
   },
   faq: {
     title: "FAQ",
     items: [
       { question: "When and where is the championship?", answer: "The Men's and Women's Artistic Gymnastics European Championships take place from 27 April to 2 May 2027 at the Karen Demirchyan Sports and Concerts Complex in Yerevan, Armenia. The dates are provisional." },
-      { question: "Are tickets on sale?", answer: "Not yet. Information on prices and where to buy will be published on this site and on the official channels." },
+      { question: "Are tickets on sale?", answer: "Not yet. Tickets will be sold through Ticketon (ticketon.am). Prices and the sales date will be published on this site and on the official channels." },
       { question: "Is the programme final?", answer: "No. The programme and the dates are provisional and subject to change. The official schedule will be published on this site." },
       { question: "How do I get from the airport to the venue?", answer: "The international airport is Zvartnots (EVN). Information on transfers to the venue will be published on this site." },
       { question: "Where can I watch the championship?", answer: "The European Broadcasting Union (EBU) is the official broadcast partner of European Gymnastics. Broadcast details will be announced on this site and on the official channels." },
@@ -165,9 +165,13 @@ const en = {
     },
     partnersHeading: "European Gymnastics partners",
     partners: {
-      "eurovision-sport": {
+      "ebu": {
         name: "European Broadcasting Union (EBU)",
         role: "Official Broadcast Partner",
+      },
+      "spieth": {
+        name: "Spieth Gymnastics",
+        role: "Official Apparatus Supplier",
       },
     },
   },

@@ -3,13 +3,19 @@ import { getDictionary } from "../dictionaries";
 
 // Partners are plain tiles, all the same size, so no partner looks bigger than another (EBU's
 // visibility must be no less than any other sponsor's). Organisers live in the footer.
-// EBU first. Add the official apparatus supplier (Gymnova or Spieth) once confirmed.
+// EBU first, then the official apparatus supplier (Spieth, confirmed 2026-12-08).
 const partners = [
   {
-    id: "eurovision-sport",
-    src: "/images/partner-logos/eurovision-sport.png",
-    width: 549,
-    height: 157,
+    id: "ebu",
+    src: "/images/partner-logos/ebu.png",
+    width: 495,
+    height: 106,
+  },
+  {
+    id: "spieth",
+    src: "/images/partner-logos/spieth.png",
+    width: 312,
+    height: 72,
   },
 ] as const;
 
@@ -27,7 +33,7 @@ export async function Partners() {
             {partners.map(({ id, src, width, height }) => {
               const p = t.partners[id];
               return (
-                <li key={id} className="w-56">
+                <li key={id} className="w-72 max-w-full">
                   <div className="flex h-28 items-center justify-center border border-ech-navy/15 bg-white p-4">
                     <Image
                       src={src}
