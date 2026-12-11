@@ -38,10 +38,10 @@ const en = {
     dayLabel: "Day",
     ticketsButton: "Ticket information",
     sessions: [
-      { iso: "2027-04-27", day: "Tuesday", date: "27 April", tag: "Qualification", session: "Women's qualification, including the team medal decision" },
-      { iso: "2027-04-28", day: "Wednesday", date: "28 April", tag: "Qualification", session: "Men's qualification, including the team medal decision" },
-      { iso: "2027-04-29", day: "Thursday", date: "29 April", tag: "Finals", session: "Women's All-Around Final" },
+      { iso: "2027-04-27", day: "Tuesday", date: "27 April", tag: "Qualification", session: "Men's qualification, including the team medal decision" },
+      { iso: "2027-04-28", day: "Wednesday", date: "28 April", tag: "Qualification", session: "Women's qualification, including the team medal decision" },
       { iso: "2027-04-29", day: "Thursday", date: "29 April", tag: "Finals", session: "Men's All-Around Final" },
+      { iso: "2027-04-29", day: "Thursday", date: "29 April", tag: "Finals", session: "Women's All-Around Final" },
       { iso: "2027-04-30", day: "Friday", date: "30 April", tag: "Finals", session: "Apparatus Finals, part 1 (women and men)" },
       { iso: "2027-05-01", day: "Saturday", date: "1 May", tag: "Finals", session: "Apparatus Finals, part 2 (women and men)" },
       { iso: "2027-05-02", day: "Sunday", date: "2 May", tag: "Finals", session: "Mixed Team Final" },
